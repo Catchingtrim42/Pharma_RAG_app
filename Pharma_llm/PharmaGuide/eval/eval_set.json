@@ -1,0 +1,79 @@
+[
+  {
+    "question": "What is metformin used for?",
+    "expected_title": "Metformin",
+    "expected_keywords": [
+      "type 2 diabetes"
+    ],
+    "answerable": true
+  },
+  {
+    "question": "What are the common side effects of metformin?",
+    "expected_title": "Metformin",
+    "expected_keywords": [
+      "nausea",
+      "diarrhea"
+    ],
+    "answerable": true
+  },
+  {
+    "question": "What is the mechanism of action of atorvastatin?",
+    "expected_title": "Atorvastatin",
+    "expected_keywords": [
+      "HMG-CoA"
+    ],
+    "answerable": true
+  },
+  {
+    "question": "Which drug class does lisinopril belong to?",
+    "expected_title": "Lisinopril",
+    "expected_keywords": [
+      "ACE"
+    ],
+    "answerable": true
+  },
+  {
+    "question": "What is amoxicillin contraindicated in?",
+    "expected_title": "Amoxicillin",
+    "expected_keywords": [
+      "penicillin"
+    ],
+    "answerable": true
+  },
+  {
+    "question": "Why should ibuprofen be used cautiously in kidney disease?",
+    "expected_title": "Ibuprofen",
+    "expected_keywords": [
+      "renal"
+    ],
+    "answerable": true
+  },
+  {
+    "question": "What is the main serious risk of paracetamol overdose?",
+    "expected_title": "Paracetamol",
+    "expected_keywords": [
+      "liver"
+    ],
+    "answerable": true
+  },
+  {
+    "question": "Which adverse effect of lisinopril is caused by bradykinin?",
+    "expected_title": "Lisinopril",
+    "expected_keywords": [
+      "cough"
+    ],
+    "answerable": true
+  },
+  {
+    "question": "What are the side effects of aspirin?",
+    "expected_title": null,
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "question": "Who won the 2018 football world cup?",
+    "expected_title": null,
+    "expected_keywords": [],
+    "answerable": false
+  }
+]
